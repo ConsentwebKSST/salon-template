@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<!-- ▼ 店名と説明文（検索結果に出る） -->
+<title>〔店名〕｜〔駅名〕の美容室</title>
+<meta name="description" content="〔駅名〕駅から徒歩〔分〕分の美容室〔店名〕。〔お店の特徴を1文で〕">
+<!-- ▼ 公開URLが決まったら入れる -->
+<link rel="canonical" href="〔公開URL〕">
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@500;700&family=Noto+Sans+JP:wght@400;500;700&family=Cormorant+Garamond:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="logo">〔店名〕</div>
+  <nav><a href="#concept">こだわり</a><a href="#menu">メニュー</a><a href="#access">アクセス</a><a class="rsv" href="#reserve">ご予約</a></nav>
+</header>
+
+<!-- ===== 1. いちばん上 ===== -->
+<div class="hero">
+  <div class="txt">
+    <p class="kana">〔店名の読み・英字〕</p>
+    <h1>〔キャッチコピー1行目〕<br>〔キャッチコピー2行目〕</h1>
+    <p>〔お店の紹介を2行くらい〕</p>
+    <a class="btn" href="〔予約ページのURL〕">ネットで予約する</a>
+  </div>
+  <div class="ph"><!-- お店の写真：<img src="images/top.jpg" alt="店内の様子"> -->お店の写真が入ります</div>
+</div>
+
+<!-- ===== 2. こだわり（3つ） ===== -->
+<section class="s" id="concept">
+  <h2>CONCEPT</h2><h3 class="t">お店のこだわり</h3>
+  <div class="pts">
+    <div class="pt"><div class="ph">写真が入ります</div><h4>〔こだわり1〕</h4><p>〔説明〕</p></div>
+    <div class="pt"><div class="ph">写真が入ります</div><h4>〔こだわり2〕</h4><p>〔説明〕</p></div>
+    <div class="pt"><div class="ph">写真が入ります</div><h4>〔こだわり3〕</h4><p>〔説明〕</p></div>
+  </div>
+</section>
+
+<!-- ===== 3. メニュー ===== -->
+<section class="s menu" id="menu">
+  <h2>MENU</h2><h3 class="t">メニュー</h3>
+  <div class="mlist">
+    <div class="mrow"><span>カット</span><b>〔金額〕円</b></div>
+    <div class="mrow"><span>カラー</span><b>〔金額〕円〜</b></div>
+    <div class="mrow"><span>パーマ</span><b>〔金額〕円〜</b></div>
+    <div class="mrow"><span>トリートメント</span><b>〔金額〕円〜</b></div>
+  </div>
+  <p class="note">※表示は税込です。髪の長さや状態により変わることがあります。</p>
+</section>
+
+<!-- ===== 4. アクセス ===== -->
+<section class="s" id="access">
+  <h2>ACCESS</h2><h3 class="t">アクセス・営業時間</h3>
+  <div class="info">
+    <dl>
+      <div><dt>住所</dt><dd>〔住所〕</dd></div>
+      <div><dt>アクセス</dt><dd>〔駅〕から徒歩〔分〕分</dd></div>
+      <div><dt>営業時間</dt><dd>〔営業時間〕</dd></div>
+      <div><dt>定休日</dt><dd>〔定休日〕</dd></div>
+      <div><dt>席数</dt><dd>〔席数〕</dd></div>
+    </dl>
+    <div class="map"><!-- Googleマップの「共有」→「地図を埋め込む」のコードをここに貼る -->地図が入ります</div>
+  </div>
+</section>
+
+<!-- ===== 5. 予約 ===== -->
+<section class="cta" id="reserve">
+  <h3>ご予約はこちらから</h3>
+  <p>空いている日時をネットで確認して、そのまま予約できます。</p>
+  <a class="btn" href="〔予約ページのURL〕">予約ページへ</a>
+</section>
+
+<footer>&copy; 〔店名〕</footer>
+<div class="spbar"><a href="〔予約ページのURL〕">ネットで予約する</a></div>
+</body>
+</html>
