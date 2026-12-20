@@ -5,28 +5,45 @@
   --bg:#F6F3EE; /* 薄い背景色 */
 }
 *{box-sizing:border-box;margin:0;padding:0}body{font-family:'Noto Sans JP',sans-serif;color:#2a2a2a;background:#fff;line-height:1.8}
+.mock{background:#111;color:#fff;font-size:12px;text-align:center;padding:6px 10px;letter-spacing:.05em}
 header{display:flex;justify-content:space-between;align-items:center;padding:18px 6vw;border-bottom:1px solid #eee;position:sticky;top:0;background:#fffffff2;z-index:2}
-.logo{font-family:'Cormorant Garamond',serif;font-size:26px;font-weight:600;color:var(--c1);letter-spacing:.04em}
-nav a{margin-left:24px;font-size:14px;color:#444;text-decoration:none}.rsv{background:var(--c1);color:#fff!important;padding:9px 18px;border-radius:999px}
+.logo{font-family:'Cormorant Garamond','Zen Kaku Gothic New',serif;font-size:26px;font-weight:600;color:var(--c1);letter-spacing:.04em}
+nav a{margin-left:22px;font-size:14px;color:#444;text-decoration:none}.rsv{background:var(--c1);color:#fff!important;padding:9px 18px;border-radius:999px}
 .hero{position:relative;min-height:76vh;display:grid;grid-template-columns:1.05fr 1fr}
 .hero .txt{padding:12vh 6vw;display:flex;flex-direction:column;justify-content:center;gap:22px;background:var(--bg)}
 .hero .kana{font-size:13px;letter-spacing:.3em;color:var(--c2)}
 .hero h1{font-family:'Zen Kaku Gothic New',sans-serif;font-size:clamp(26px,3vw,42px);line-height:1.4;color:var(--c1)}
 .hero p{color:#555;max-width:440px}
-.ph{background:linear-gradient(135deg,var(--c1),var(--c2));display:flex;align-items:flex-end;justify-content:flex-end;padding:18px;color:#ffffffcc;font-size:13px;letter-spacing:.1em}
+.ph{background:linear-gradient(135deg,var(--c1),var(--c2));display:flex;align-items:flex-end;justify-content:flex-end;padding:18px;color:#ffffffcc;font-size:13px;letter-spacing:.1em;text-align:right}
 .btn{display:inline-block;background:var(--c1);color:#fff;text-decoration:none;padding:14px 30px;border-radius:999px;font-weight:700;font-size:15px;width:max-content}
+.btn.line{background:transparent;border:1px solid currentColor}
 section.s{padding:90px 6vw}h2{font-family:'Cormorant Garamond',serif;font-size:15px;letter-spacing:.35em;color:var(--c2);margin-bottom:6px;font-weight:600}
 h3.t{font-family:'Zen Kaku Gothic New',sans-serif;font-size:28px;color:var(--c1);margin-bottom:40px}
 .pts{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}.pt .ph{height:200px;margin-bottom:18px;border-radius:4px}
 .pt h4{font-size:18px;color:var(--c1);margin-bottom:6px}.pt p{font-size:14px;color:#555}
-.menu{background:var(--bg)}.mlist{max-width:720px}.mrow{display:flex;justify-content:space-between;border-bottom:1px solid #ddd;padding:16px 0;font-size:16px}
-.mrow b{color:var(--c1);font-weight:700}.note{font-size:12px;color:#888;margin-top:14px}
+/* スタッフ */
+.staff{background:#fff}.slist{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:36px;max-width:980px}
+.card{display:grid;grid-template-columns:150px 1fr;gap:22px;align-items:start}
+.card .ph{flex-direction:column;aspect-ratio:4/5;border-radius:6px;font-size:11px;align-items:center;justify-content:center;text-align:center;padding:10px;line-height:1.6}
+.card .ph small{display:block;font-size:10px;opacity:.8;margin-top:6px;letter-spacing:0}
+.card .role{font-size:12px;color:var(--c2);letter-spacing:.15em;font-weight:700}
+.card .nm{font-family:'Zen Kaku Gothic New',sans-serif;font-size:22px;color:var(--c1);margin:2px 0 8px}
+.card dl div{grid-template-columns:72px 1fr;padding:6px 0;font-size:13px}
+.tags{display:flex;flex-wrap:wrap;gap:6px}.tags span{font-size:12px;border:1px solid var(--c2);color:var(--c1);border-radius:999px;padding:1px 10px}
+.card .msg{margin-top:10px;font-size:14px;color:#555;background:var(--bg);padding:12px 14px;border-radius:6px}
+/* メニュー */
+.menu{background:var(--bg)}.mwrap{display:grid;grid-template-columns:1fr 1fr;gap:10px 48px;max-width:980px}
+.mgrp h4{font-family:'Zen Kaku Gothic New',sans-serif;font-size:17px;color:var(--c1);border-left:3px solid var(--c2);padding-left:10px;margin:18px 0 4px}
+.mrow{display:flex;justify-content:space-between;gap:12px;border-bottom:1px solid #ddd;padding:12px 0;font-size:15px}
+.mrow b{color:var(--c1);font-weight:700;white-space:nowrap}.note{font-size:12px;color:#888;margin-top:20px}
+.first{margin-top:26px;max-width:980px;background:#fff;border-radius:8px;padding:18px 22px;font-size:14px;color:#555}.first b{color:var(--c1)}
+/* アクセス */
 .info{display:grid;grid-template-columns:1fr 1fr;gap:40px}dl div{display:grid;grid-template-columns:96px 1fr;padding:12px 0;border-bottom:1px solid #eee;font-size:15px}dt{color:var(--c2);font-weight:700}
 .map{background:#eceae6;display:flex;align-items:center;justify-content:center;color:#888;font-size:14px;min-height:260px;border-radius:4px}
-.cta{background:var(--c1);color:#fff;text-align:center;padding:80px 6vw}.cta h3{font-family:'Zen Kaku Gothic New';font-size:26px;margin-bottom:12px}.cta p{color:#ffffffb0;margin-bottom:26px}.cta .btn{background:#fff;color:var(--c1)}
+.cta{background:var(--c1);color:#fff;text-align:center;padding:80px 6vw}.cta h3{font-family:'Zen Kaku Gothic New';font-size:26px;margin-bottom:12px}.cta p{color:#ffffffb0;margin-bottom:26px}.cta .btn{background:#fff;color:var(--c1);margin:6px}.cta .btn.line{background:transparent;color:#fff}
 footer{text-align:center;font-size:12px;color:#888;padding:28px}
+.tbd{color:#a08c6a;font-weight:400;font-size:.9em;border-bottom:1px dashed #c9b796}
 .spbar{display:none}
 @media(max-width:760px){nav a:not(.rsv){display:none}.logo{font-size:19px;white-space:nowrap}nav{flex-shrink:0;margin-left:10px}.hero{grid-template-columns:1fr}.hero .ph{min-height:220px;order:-1}.hero .txt{padding:40px 6vw}
-.pts,.info{grid-template-columns:1fr}section.s{padding:60px 6vw}.spbar{display:block;position:sticky;bottom:0;background:var(--c1);text-align:center;padding:12px}.spbar a{color:#fff;font-weight:700;text-decoration:none}}
-
-.ph img,.pt .ph img{width:100%;height:100%;object-fit:cover}
+.pts,.info,.mwrap{grid-template-columns:1fr}.card{grid-template-columns:110px 1fr;gap:16px}section.s{padding:60px 6vw}.spbar{display:block;position:sticky;bottom:0;background:var(--c1);text-align:center;padding:12px}.spbar a{color:#fff;font-weight:700;text-decoration:none}}
+.ph img{width:100%;height:100%;object-fit:cover}
